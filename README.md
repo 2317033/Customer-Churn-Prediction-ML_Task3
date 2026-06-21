@@ -220,7 +220,7 @@ CUSTOMER_CHURN/
 ## Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/2317033/CODSOFT.git
+git clone https://github.com/2317033/Customer-Churn-Prediction-ML_Task3
 ```
 
 ---
